@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevAutônomo - Sites para Profissionais Independentes</title>
+    <style>
+
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+
+
+        .section {
+            padding: 60px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .flex-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+        .flex-item {
+            flex: 1 1 300px;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        header {
+            background: #007bff;
+            color: #fff;
+            padding: 100px 0;
+        }
+        header h1 {
+            font-size: 2.5em;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        #servicos {
+            background: #fff;
+        }
+        #vantagens {
+            background: #e9ecef;
+        }
+        #beneficios {
+            background: #fff;
+        }
+        #contato {
+            background: #007bff;
+            color: #fff;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 600px;
+            width: 100%;
+            gap: 10px;
+        }
+        input, textarea, button {
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+        }
+        button {
+            background: #28a745;
+            color: #fff;
+            cursor: pointer;
+        }
+        footer {
+            background: #343a40;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+
+
+        @media (max-width: 768px) {
+            header {
+                padding: 60px 0;
+            }
+            header h1 {
+                font-size: 2em;
+            }
+            .flex-row {
+                flex-direction: column;
+            }
+            .flex-item {
+                flex: 1 1 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    
+
+
+
+    <header class="section">
+        <div class="container">
+            <h1>DevAutônomo - Desenvolvedor Web para Profissionais Independentes</h1>
+            <p>Sou um programador freelancer especializado em criar sites acessíveis e profissionais para autônomos como pintores, marceneiros, psicólogos, nutricionistas e mais. Ajudo você a se destacar online!</p>
+        </div>
+    </header>
+
+    
+
+
+
+
+    <section id="servicos" class="section">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="flex-row">
+                <div class="flex-item">
+                    <h3>Criação de Sites Personalizados</h3>
+                    <p>Sites responsivos para autônomos, otimizados para buscas e redes sociais.</p>
+                </div>
+                <div class="flex-item">
+                    <h3>Manutenção e Atualizações</h3>
+                    <p>Suporte contínuo para manter seu site atualizado e funcional.</p>
+                </div>
+                <div class="flex-item">
+                    <h3>Integração com Redes Sociais</h3>
+                    <p>Conecte seu site às suas redes para maior engajamento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+
+
+    <section id="vantagens" class="section">
+        <div class="container">
+            <h2>Vantagens de Trabalhar Conosco</h2>
+            <div class="flex-row">
+                <div class="flex-item">
+                    <h3>Preços Acessíveis</h3>
+                    <p>Pacotes sob medida para pequenos negócios, sem custos exorbitantes.</p>
+                </div>
+                <div class="flex-item">
+                    <h3>Design Responsivo</h3>
+                    <p>Seu site perfeito em desktops, tablets e celulares.</p>
+                </div>
+                <div class="flex-item">
+                    <h3>Suporte Personalizado</h3>
+                    <p>Atendimento dedicado para autônomos, com foco nas suas necessidades.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+
+
+
+    <section id="beneficios" class="section">
+        <div class="container">
+            <h2>Benefícios para Seu Negócio</h2>
+            <p>Aumente sua visibilidade online, atraia mais clientes e profissionalize sua presença digital. Com um site bem feito, você pode exibir portfólios, depoimentos e formas de contato, convertendo visitantes em clientes.</p>
+            <div class="flex-row">
+                <div class="flex-item">
+                    <h3>Maior Alcance</h3>
+                    <p>Chegue a clientes via buscas e anúncios.</p>
+                </div>
+                <div class="flex-item">
+                    <h3>Credibilidade</h3>
+                    <p>Um site profissional transmite confiança.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+
+
+    <section id="contato" class="section" >
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p>Preencha o formulário abaixo e vamos conversar sobre como posso ajudar seu negócio autônomo a brilhar online!</p>
+            <form>
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu Email" required>
+                <input type="text" placeholder="Seu Profissão (ex: Pintor)" required>
+                <textarea placeholder="Descreva suas necessidades" rows="5" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 DevAutônomo. Todos os direitos reservados. | Email: contato@devautonomo.com | Telefone: (11) 99999-9999</p>
+        </div>
+    </footer>
+</body>
+</html>
